@@ -12,6 +12,9 @@ It's served by the Cloudflare Worker named `nathanneurotic` (static assets only)
 - Images are in `public/img/`. Screenshots in `img/shots/` are real captures taken from each project's own docs.
 - Fonts are IBM Plex Sans and Mono (SIL Open Font License, see `public/fonts/OFL.txt`).
 
+- The home page towers are drawn by `towers.mjs` from `src/data/activity.json`: commits per project per month. To refresh them with the latest year of commits, run `node tools/update-activity.mjs` (needs git), then rebuild.
+- The Side quests page (`/side-quests/`) is deliberately unlisted: it isn't in the menu, nothing links to it, it's marked `noindex` and left out of the sitemap. It only opens from a direct link. The old `/visual/` and `/sound/` addresses still redirect to it.
+
 After editing a page, rebuild the HTML:
 
 ```bash
@@ -49,5 +52,6 @@ The old portfolio folder on Nathan's PC (`sites-plugin-sites-openai-curated-remo
 ## Rules this site follows
 
 - Lead with real work: real screenshots, real facts from the project READMEs.
-- Anything made with AI (the art and the Suno songs) is labeled as such, on its own page.
+- Anything made with AI (the art and the Suno songs) is labeled as such, on its own unlisted page.
+- Art on the main pages is made from real data or real screenshots, never generated.
 - Plain writing. No slogans.

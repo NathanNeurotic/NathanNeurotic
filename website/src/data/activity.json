@@ -1,0 +1,125 @@
+{
+ "window": [
+  "2025-12",
+  "2026-11"
+ ],
+ "months": [
+  "2025-12",
+  "2026-01",
+  "2026-02",
+  "2026-03",
+  "2026-04",
+  "2026-05",
+  "2026-06",
+  "2026-07",
+  "2026-08",
+  "2026-09",
+  "2026-10",
+  "2026-11"
+ ],
+ "note": "Non-merge commits per month on each project's default branch, by author date. RiptOPL combines the C++ main line and the legacy C edition, counting shared commits once.",
+ "projects": [
+  {
+   "name": "RiptOPL",
+   "counts": [
+    1,
+    0,
+    0,
+    6,
+    5,
+    2,
+    1,
+    0,
+    346,
+    557,
+    1369,
+    438
+   ]
+  },
+  {
+   "name": "Launchstation",
+   "counts": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    92,
+    754,
+    311
+   ]
+  },
+  {
+   "name": "POPSLoader",
+   "counts": [
+    0,
+    0,
+    0,
+    93,
+    34,
+    87,
+    219,
+    218,
+    22,
+    6,
+    67,
+    36
+   ]
+  },
+  {
+   "name": "PS2-Servers",
+   "counts": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    177,
+    122,
+    78,
+    53,
+    114,
+    107
+   ]
+  },
+  {
+   "name": "launcHER",
+   "counts": [
+    0,
+    0,
+    19,
+    2,
+    16,
+    5,
+    34,
+    15,
+    0,
+    14,
+    14,
+    7
+   ]
+  },
+  {
+   "name": "Simple Media System",
+   "counts": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    27,
+    179,
+    15,
+    0,
+    81,
+    37
+   ]
+  }
+ ]
+}

@@ -5,14 +5,14 @@
 import { readFileSync, writeFileSync, mkdirSync, readdirSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
+import { renderTowers } from "./towers.mjs";
 
 const root = dirname(fileURLToPath(import.meta.url));
 const SITE = "https://nathanneurotic.com";
-const CSS_VERSION = "3";
+const CSS_VERSION = "4";
 
 const nav = [
   ["work", "/work/", "Projects"],
-  ["quests", "/side-quests/", "Side quests"],
   ["about", "/about/", "About"],
   ["contact", "/contact/", "Contact"],
 ];
@@ -60,7 +60,7 @@ ${body.trim()}
 </main>
 <footer class="site-footer">
 <div class="wrap">
-<a class="frog" href="/side-quests/#frogs" title="ribbit" aria-label="This way to the frogs"><svg viewBox="0 0 64 44" width="44" height="30" aria-hidden="true"><path d="M4 44 Q4 16 32 16 Q60 16 60 44 Z" fill="#5d8a5a"/><g class="frog-eyes"><circle cx="20" cy="17" r="9" fill="#5d8a5a"/><circle cx="44" cy="17" r="9" fill="#5d8a5a"/><circle cx="20" cy="17" r="6.5" fill="#e8e4da"/><circle cx="44" cy="17" r="6.5" fill="#e8e4da"/><circle cx="20.5" cy="18" r="3" fill="#14121a"/><circle cx="44.5" cy="18" r="3" fill="#14121a"/></g></svg></a>
+<span class="frog" title="ribbit" aria-hidden="true"><svg viewBox="0 0 64 44" width="44" height="30" aria-hidden="true"><path d="M4 44 Q4 16 32 16 Q60 16 60 44 Z" fill="#5d8a5a"/><g class="frog-eyes"><circle cx="20" cy="17" r="9" fill="#5d8a5a"/><circle cx="44" cy="17" r="9" fill="#5d8a5a"/><circle cx="20" cy="17" r="6.5" fill="#e8e4da"/><circle cx="44" cy="17" r="6.5" fill="#e8e4da"/><circle cx="20.5" cy="18" r="3" fill="#14121a"/><circle cx="44.5" cy="18" r="3" fill="#14121a"/></g></svg></span>
 <p>Nathan / Ripto &middot; <a href="mailto:contact@nathanneurotic.com">contact@nathanneurotic.com</a></p>
 <ul>
 <li><a href="https://github.com/NathanNeurotic">GitHub</a></li>
@@ -83,7 +83,12 @@ for (const file of readdirSync(pagesDir).filter((f) => f.endsWith(".html")).sort
   const m = raw.match(/^<!--\s*(\{.*?\})\s*-->\s*/s);
   if (!m) throw new Error(`${file}: missing JSON header comment`);
   const meta = JSON.parse(m[1]);
-  const html = layout(meta, raw.slice(m[0].length));
+  let body = raw.slice(m[0].length);
+  if (body.includes("<!--TOWERS-->")) {
+    const activity = JSON.parse(readFileSync(join(root, "src", "data", "activity.json"), "utf8"));
+    body = body.replace("<!--TOWERS-->", renderTowers(activity));
+  }
+  const html = layout(meta, body);
   const out = meta.output
     ? join(root, "public", meta.output)
     : join(root, "public", meta.path, "index.html");
