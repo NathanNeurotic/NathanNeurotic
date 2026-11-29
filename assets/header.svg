@@ -80,10 +80,7 @@
 
   <!-- rotating tagline -->
   <g class="mono" font-size="18" fill="#d4d4e0" text-anchor="middle">
-    <text class="say" x="480" y="184"><tspan fill="#8b5cf6">&gt;</tspan> writing code<tspan class="cur" fill="#facc15">▍</tspan></text>
-    <text class="say" x="480" y="184"><tspan fill="#8b5cf6">&gt;</tspan> designing pixels<tspan class="cur" fill="#facc15">▍</tspan></text>
-    <text class="say" x="480" y="184"><tspan fill="#8b5cf6">&gt;</tspan> making noise<tspan class="cur" fill="#facc15">▍</tspan></text>
-    <text class="say" x="480" y="184"><tspan fill="#8b5cf6">&gt;</tspan> repairing hardware<tspan class="cur" fill="#facc15">▍</tspan></text>
+    <text class="say" x="480" y="184"><tspan fill="#8b5cf6">&gt;</tspan> Generating . . .  class="cur" fill="#facc15">▍</tspan></text>
   </g>
 
   <!-- waveform: 32 bars, centered (x 287 → 673) -->
