@@ -5,6 +5,8 @@ at the top of the READMEs, docs sites and wikis of:
 
 RiptOPL · Launchstation · PS2-Servers · launcHER · Simple-Media-System · POPSLoader
 
+The project row also links to [PlayStation 2 Software Plaza](https://github.com/NathanNeurotic/PS2SP).
+
 Translations are live. Each language link opens the page through Google Translate,
 so a translation always matches the current English text and nothing has to be kept
 in sync by hand.

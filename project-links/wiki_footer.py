@@ -6,8 +6,10 @@ from add_header import OWNER, PROJECTS, LANGUAGES  # noqa: E402
 
 
 def footer(repo):
-    projects = " · ".join("**%s**" % p if p == repo else "[%s](https://github.com/%s/%s)" % (p, OWNER, p)
-                          for p in PROJECTS)
+    projects = " · ".join(
+        "**%s**" % label if project == repo else "[%s](https://github.com/%s/%s)" % (label, OWNER, project)
+        for project, label in PROJECTS.items()
+    )
     langs = " · ".join("[%s](https://github-com.translate.goog/%s/%s/wiki?_x_tr_sl=en&_x_tr_tl=%s&_x_tr_hl=%s)"
                        % (label, OWNER, repo, code, code) for label, code in LANGUAGES)
     return projects + "\n\nTranslate this wiki (automatic, by Google): " + langs

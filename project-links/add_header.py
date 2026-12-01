@@ -5,7 +5,7 @@ Usage: python3 add_header.py <repo-name> <path/to/README.md>
 
 The block sits between the two marker comments, so running this again replaces it
 in place instead of adding a second copy. Edit PROJECTS or LANGUAGES here and rerun
-on every repo to keep all six READMEs identical.
+on each repository that displays the shared navigation.
 
 Translations are live: each language link opens the repository page through Google
 Translate's page proxy, so the translation always matches the current README and
@@ -15,8 +15,15 @@ import sys
 from pathlib import Path
 
 OWNER = "NathanNeurotic"
-PROJECTS = ["RiptOPL", "Launchstation", "PS2-Servers", "launcHER",
-            "Simple-Media-System", "POPSLoader"]
+PROJECTS = {
+    "RiptOPL": "RiptOPL",
+    "Launchstation": "Launchstation",
+    "PS2-Servers": "PS2-Servers",
+    "launcHER": "launcHER",
+    "Simple-Media-System": "Simple-Media-System",
+    "POPSLoader": "POPSLoader",
+    "PS2SP": "PlayStation 2 Software Plaza",
+}
 
 # (label in its own language, Google Translate code). Mirrors RiptOPL's own UI
 # language list (lng/fork/*.yml). Ryukyuan is left out: Google cannot translate it.
@@ -39,11 +46,11 @@ END = "<!-- project-links:end -->"
 
 def block(repo):
     links = []
-    for p in PROJECTS:
-        if p == repo:
-            links.append("<b>%s</b>" % p)
+    for project, label in PROJECTS.items():
+        if project == repo:
+            links.append("<b>%s</b>" % label)
         else:
-            links.append('<a href="https://github.com/%s/%s">%s</a>' % (OWNER, p, p))
+            links.append('<a href="https://github.com/%s/%s">%s</a>' % (OWNER, project, label))
     langs = ["<b>English</b>"]
     for label, code in LANGUAGES:
         url = ("https://github-com.translate.goog/%s/%s?_x_tr_sl=en&amp;_x_tr_tl=%s"
