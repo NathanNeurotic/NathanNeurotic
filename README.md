@@ -3,7 +3,8 @@
 </p>
 
 <p align="center">
-  I collaborate and support PS2 homebrew tooling, UI and themes, make noise on the side, and fix hardware for fun. Thank you for your time, and your publicity.
+  I collaborate and support PS2 homebrew tooling, UI and themes, make noise on the side, and fix hardware for fun.<br>
+  Thank you for your time, and your publicity.
 </p>
 
 <p align="center">
