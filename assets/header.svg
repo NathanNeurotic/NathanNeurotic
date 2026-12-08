@@ -1,21 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 260" width="960" height="260" role="img" aria-labelledby="t d">
   <title id="t">NathanNeurotic — Ripto</title>
-  <desc id="d">Animated header in crimson red, electric cyan, metallic silver, and near-black, featuring a shimmering name, floating PlayStation symbols, a blinking terminal cursor, and an animated waveform.</desc>
+  <desc id="d">Animated header in deep crimson, steel blue, metallic silver, gunmetal, and near-black, featuring a shimmering name, floating PlayStation symbols, a blinking terminal cursor, and an animated waveform.</desc>
 
   <defs>
     <linearGradient id="shine" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="640" y2="0" spreadMethod="repeat">
-      <stop offset="0" stop-color="#E33A50"/>
-      <stop offset="0.35" stop-color="#D9E0E7"/>
-      <stop offset="0.5" stop-color="#24D4EE"/>
-      <stop offset="0.65" stop-color="#D9E0E7"/>
-      <stop offset="1" stop-color="#E33A50"/>
+      <stop offset="0" stop-color="#A1263B"/>
+      <stop offset="0.22" stop-color="#68737F"/>
+      <stop offset="0.35" stop-color="#D0D5DA"/>
+      <stop offset="0.5" stop-color="#2C8FA7"/>
+      <stop offset="0.65" stop-color="#B9C1C9"/>
+      <stop offset="0.78" stop-color="#68737F"/>
+      <stop offset="1" stop-color="#A1263B"/>
       <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="640 0" dur="6s" repeatCount="indefinite"/>
     </linearGradient>
 
     <linearGradient id="bar" gradientUnits="userSpaceOnUse" x1="286" y1="0" x2="680" y2="0">
-      <stop offset="0" stop-color="#E33A50"/>
-      <stop offset="0.5" stop-color="#D9E0E7"/>
-      <stop offset="1" stop-color="#24D4EE"/>
+      <stop offset="0" stop-color="#A1263B"/>
+      <stop offset="0.3" stop-color="#78838D"/>
+      <stop offset="0.5" stop-color="#C0C7CE"/>
+      <stop offset="0.7" stop-color="#73808B"/>
+      <stop offset="1" stop-color="#2C8FA7"/>
     </linearGradient>
 
     <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
@@ -93,8 +97,8 @@
 
   <!-- Online status -->
   <g transform="translate(382 30)">
-    <circle cx="6" cy="6" r="4" fill="#24D4EE" class="pulse"/>
-    <circle cx="6" cy="6" r="4" fill="#24D4EE"/>
+    <circle cx="6" cy="6" r="4" fill="#2C8FA7" class="pulse"/>
+    <circle cx="6" cy="6" r="4" fill="#2C8FA7"/>
     <text x="20" y="10.5" class="mono" font-size="13" fill="#9BA8B4" letter-spacing="1">ONLINE · PS2 HOMEBREW</text>
   </g>
 
@@ -104,28 +108,28 @@
   <!-- PlayStation symbols -->
   <g fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
     <g class="bob" style="animation-delay:0s">
-      <path d="M380 145 l7 -13 l7 13 z" stroke="#E33A50"/>
+      <path d="M380 145 l7 -13 l7 13 z" stroke="#A1263B"/>
     </g>
 
     <g class="bob" style="animation-delay:-1s">
-      <circle cx="412" cy="139" r="7" stroke="#24D4EE"/>
+      <circle cx="412" cy="139" r="7" stroke="#2C8FA7"/>
     </g>
 
     <g class="bob" style="animation-delay:-2s">
-      <path d="M541 132 l13 13 M554 132 l-13 13" stroke="#D9E0E7"/>
+      <path d="M541 132 l13 13 M554 132 l-13 13" stroke="#B9C1C9"/>
     </g>
 
     <g class="bob" style="animation-delay:-3s">
-      <rect x="566" y="132" width="13" height="13" rx="1.5" stroke="#E33A50"/>
+      <rect x="566" y="132" width="13" height="13" rx="1.5" stroke="#A1263B"/>
     </g>
   </g>
 
   <!-- RIPTO subtitle -->
-  <text x="484" y="144" text-anchor="middle" class="mono" font-size="15" font-weight="700" letter-spacing="9" fill="#D9E0E7">RIPTO</text>
+  <text x="484" y="144" text-anchor="middle" class="mono" font-size="15" font-weight="700" letter-spacing="9" fill="#B9C1C9">RIPTO</text>
 
   <!-- Terminal tagline -->
-  <g class="mono" font-size="18" fill="#D4DCE3" text-anchor="middle">
-    <text x="480" y="184"><tspan fill="#E33A50">&gt;</tspan> Generating . . . <tspan class="cur" fill="#24D4EE">▍</tspan></text>
+  <g class="mono" font-size="18" fill="#C0C7CE" text-anchor="middle">
+    <text x="480" y="184"><tspan fill="#A1263B">&gt;</tspan> Generating . . . <tspan class="cur" fill="#2C8FA7">▍</tspan></text>
   </g>
 
   <!-- Animated waveform: 32 centered bars -->
