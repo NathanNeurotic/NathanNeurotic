@@ -17,7 +17,6 @@ from pathlib import Path
 OWNER = "NathanNeurotic"
 PROJECTS = {
     "RiptOPL": "RiptOPL",
-    "Launchstation": "Launchstation",
     "PS2-Servers": "PS2-Servers",
     "launcHER": "launcHER",
     "Simple-Media-System": "Simple-Media-System",
