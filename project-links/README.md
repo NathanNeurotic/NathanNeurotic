@@ -3,7 +3,7 @@
 These scripts generate the small row of project links and the language list you see
 at the top of the READMEs, docs sites and wikis of:
 
-RiptOPL · PS2-Servers · launcHER · Simple-Media-System · POPSLoader
+RiptOPL · PS2-Servers · launcHER · Simple-Media-System · POPSLoader · cAIntroller
 
 The project row also links to [PlayStation 2 Software Plaza](https://github.com/NathanNeurotic/PS2SP).
 
