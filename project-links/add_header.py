@@ -21,6 +21,7 @@ PROJECTS = {
     "launcHER": "launcHER",
     "Simple-Media-System": "Simple-Media-System",
     "POPSLoader": "POPSLoader",
+    "cAIntroller": "cAIntroller",
     "PS2SP": "PlayStation 2 Software Plaza",
 }
 
